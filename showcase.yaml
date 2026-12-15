@@ -1286,3 +1286,14 @@
   author: xueelf
   mode: native
   image: images/textend.jpg
+
+- name: MyClash
+  description: >-
+    A pure-Go, cross-platform native proxy client powered by an embedded
+    Mihomo core, featuring a Liquid Glass UI, a 3D solar system backdrop with
+    an interactive Earth horizon, proxy workbench, subscription overrides,
+    site unlock checks, and privileged TUN mode.
+  url: https://github.com/KevinTao/myclash
+  author: KevinTao
+  mode: native
+  image: images/myclash.jpg
